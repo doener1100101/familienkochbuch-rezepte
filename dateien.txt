@@ -58,6 +58,7 @@ Einreichungen/mwq80dkcjduh8.json
 README.md
 Rezepte/Apfel-Gewürz-Karamell (Christmas Crack).md
 Rezepte/Bilder/Apfel-Gewürz-Karamell (Christmas Crack).jpg
+Rezepte/Bilder/Apfelkuchen vom Blech mit Streusel.jpg
 Rezepte/Bilder/Blaubeermuffins mit Joghurt.jpg
 Rezepte/Bilder/Blitz-Butterkuchen vom Blech.jpg
 Rezepte/Bilder/Cheeseburger-Kuchen.jpg
