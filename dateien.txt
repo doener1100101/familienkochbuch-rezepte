@@ -56,6 +56,8 @@ Einreichungen/mw9bll10m6oxp.json
 Einreichungen/mwcj5c40kgxtg.json
 Einreichungen/mwq80dkcjduh8.json
 Einreichungen/mx67piz06asc4.json
+Einreichungen/mxi3wjybmjt0k.json
+Einreichungen/mxi5b0ztwn8ru.json
 README.md
 Rezepte/Apfel-Gewürz-Karamell (Christmas Crack).md
 Rezepte/Apfelkuchen vom Blech mit Streusel.md
@@ -92,6 +94,7 @@ Rezepte/Bilder/Saftiger Spekulatius-Kuchen mit weißer Schokoglasur.jpg
 Rezepte/Bilder/Schokoladen-Blechkuchen.jpg
 Rezepte/Bilder/Schweizer Wurstsalat.jpg
 Rezepte/Bilder/Spekulatius-Käsekuchen.jpg
+Rezepte/Bilder/Viennetta-Eis-Dessert mit Himbeeren und Baiser.jpg
 Rezepte/Bilder/Waldmeistertörtchen.jpg
 Rezepte/Blaubeermuffins mit Joghurt.md
 Rezepte/Blitz-Butterkuchen vom Blech.md
@@ -125,6 +128,7 @@ Rezepte/Kritharaki-Pfanne mit Würstchen.md
 Rezepte/Käsesalat mit Ananas.md
 Rezepte/Lasagne-Suppe.md
 Rezepte/Linsen-Dal.md
+Rezepte/Löffelbiskuits mit Roter Grütze.md
 Rezepte/Nacho-Salat.md
 Rezepte/One-Pot-Orzo mit Hähnchen und Feta.md
 Rezepte/Orangen-Vanille-Crème mit Christstollen.md
@@ -137,6 +141,7 @@ Rezepte/Salzbraten mit kalter Zwiebelsoße.md
 Rezepte/Schokoladen-Blechkuchen.md
 Rezepte/Schweizer Wurstsalat.md
 Rezepte/Spekulatius-Käsekuchen.md
+Rezepte/Viennetta-Eis-Dessert mit Himbeeren und Baiser.md
 Rezepte/Waldmeistertörtchen.md
 app/Familienkochbuch.apk
 app/config.json
