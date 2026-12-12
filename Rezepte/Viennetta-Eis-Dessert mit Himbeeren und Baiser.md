@@ -34,10 +34,10 @@ erstellt: "2026-12-11"
 
 ## Zubereitung
 1. Viennetta-Eis 10–15 Minuten antauen lassen.
-2. Eis, Joghurt, Himbeeren und Baiser in eine Auflaufform schichten.
+2. Reihenfolge: Eis, Joghurt, Himbeeren und Baiser abwechselnd schichten; Baiser- und Schokoraspel-Topping für mehr Knusper idealerweise erst kurz vor dem Servieren aufsetzen.
 3. Mit Baiser, Himbeeren und Schokoraspeln nach Wahl dekorieren.
 4. Direkt servieren oder vorher noch 1–2 Stunden ins Gefrierfach stellen.
 
 ## Notizen
-- Die Vorlage sagt nur „Schichten“ – die genaue Reihenfolge der Schichten stand nicht dabei.
-- Die Beschreibung im Screenshot war am Ende abgeschnitten; Gesamtzeit daher offen (mit Gefrierfach ca. 1,5–2,5 Std.).
+- Wenn du Baiser mit im Spiel hast, gilt allerdings die Gegenprobe: Baiser zieht schnell Feuchtigkeit aus Joghurt und Himbeeren. Darum ist es oft am besten, das Baiser nicht direkt in die feuchten Schichten zu mischen, sondern erst kurz vor dem Servieren obenauf zu geben – oder zumindest durch eine Schicht Eis oder Joghurt von den Himbeeren zu trennen.
+- Bearbeitet am 2026-12-12 von Petra: Reihenfolge der Schichten ergänzt, Hinweis zum Baiser statt der alten Notizen
