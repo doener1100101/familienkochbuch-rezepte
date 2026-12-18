@@ -59,6 +59,7 @@ Einreichungen/mx67piz06asc4.json
 Einreichungen/mxi3wjybmjt0k.json
 Einreichungen/mxi5b0ztwn8ru.json
 Einreichungen/mxkigq4zqfvqc.json
+Einreichungen/mxsrbni36y2rk.json
 README.md
 Rezepte/Apfel-Gewürz-Karamell (Christmas Crack).md
 Rezepte/Apfelkuchen vom Blech mit Streusel.md
@@ -86,6 +87,7 @@ Rezepte/Bilder/Kritharaki-Pfanne mit Würstchen.jpg
 Rezepte/Bilder/Lasagne-Suppe.jpg
 Rezepte/Bilder/Linsen-Dal.jpg
 Rezepte/Bilder/Nacho-Salat.jpg
+Rezepte/Bilder/Omas Apfelkuchen vom Blech.jpg
 Rezepte/Bilder/One-Pot-Orzo mit Hähnchen und Feta.jpg
 Rezepte/Bilder/Orangen-Vanille-Crème mit Christstollen.jpg
 Rezepte/Bilder/Pfannkuchen.jpg
@@ -131,6 +133,7 @@ Rezepte/Lasagne-Suppe.md
 Rezepte/Linsen-Dal.md
 Rezepte/Löffelbiskuits mit Roter Grütze.md
 Rezepte/Nacho-Salat.md
+Rezepte/Omas Apfelkuchen vom Blech.md
 Rezepte/One-Pot-Orzo mit Hähnchen und Feta.md
 Rezepte/Orangen-Vanille-Crème mit Christstollen.md
 Rezepte/Pfannkuchen.md
