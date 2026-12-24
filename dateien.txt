@@ -61,6 +61,8 @@ Einreichungen/mxi5b0ztwn8ru.json
 Einreichungen/mxkigq4zqfvqc.json
 Einreichungen/mxsrbni36y2rk.json
 Einreichungen/mxw3pnn98okp4.json
+Einreichungen/my1hr4s9xjkci.json
+Einreichungen/my1hydrdxwo98.json
 README.md
 Rezepte/Apfel-Gewürz-Karamell (Christmas Crack).md
 Rezepte/Apfelkuchen vom Blech mit Streusel.md
@@ -95,6 +97,7 @@ Rezepte/Bilder/Orangen-Vanille-Crème mit Christstollen.jpg
 Rezepte/Bilder/Pfannkuchen.jpg
 Rezepte/Bilder/Quark-Pudding-Blätterteigstangen.jpg
 Rezepte/Bilder/Quinoa-Schoko-Waffeln.jpg
+Rezepte/Bilder/Raclette-Krustenbrot Deluxe.jpg
 Rezepte/Bilder/Saftiger Spekulatius-Kuchen mit weißer Schokoglasur.jpg
 Rezepte/Bilder/Schokoladen-Blechkuchen.jpg
 Rezepte/Bilder/Schweizer Wurstsalat.jpg
@@ -143,6 +146,7 @@ Rezepte/Pfannkuchen.md
 Rezepte/Quark-Pudding-Blätterteigstangen.md
 Rezepte/Quarktorte ohne Boden.md
 Rezepte/Quinoa-Schoko-Waffeln.md
+Rezepte/Raclette-Krustenbrot Deluxe.md
 Rezepte/Saftiger Spekulatius-Kuchen mit weißer Schokoglasur.md
 Rezepte/Salzbraten mit kalter Zwiebelsoße.md
 Rezepte/Schokoladen-Blechkuchen.md
